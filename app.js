@@ -1,0 +1,15 @@
+"use strict";
+const startingBalance = 1000;
+const conversionRate = 1630;
+const feePercent = 0.02;
+const convertedAmount = startingBalance * conversionRate;
+const transactionFee = convertedAmount * feePercent;
+const finalAmount = convertedAmount - transactionFee;
+console.log("CURRENCY EXCHANGE RECEIPT");
+console.log(" ");
+console.log("Starting Amount:  USD " + startingBalance);
+console.log("Conversion Rate:  " + conversionRate);
+console.log("Converted Amount: NGN " + convertedAmount);
+console.log("Transaction Fee:  NGN " + transactionFee);
+console.log(" ");
+console.log("Final Amount:     NGN " + finalAmount);
